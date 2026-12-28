@@ -61,3 +61,4 @@
 # copy of the site (both hosts 200) and splitting canonical signals.
 # Audit 2026-12-28 finding website.canonical.www_apex_mismatch.
 http://www.eauclairetreetrim.com/*    https://eauclairetreetrim.com/:splat    301
+https://www.eauclairetreetrim.com/*   https://eauclairetreetrim.com/:splat    301
