@@ -55,3 +55,10 @@
 /tree-care/          /tree-care              301
 /eau-claire/         /eau-claire             301
 /chipwa-falls/       /chipwa-falls           301
+
+# www -> apex 301. The other two microsites get this from a Cloudflare zone
+# rule; trim has none, so www.eauclairetreetrim.com was serving a duplicate
+# copy of the site (both hosts 200) and splitting canonical signals.
+# Audit 2026-12-28 finding website.canonical.www_apex_mismatch.
+http://www.eauclairetreetrim.com/*    https://eauclairetreetrim.com/:splat    301
+https://www.eauclairetreetrim.com/*   https://eauclairetreetrim.com/:splat    301
